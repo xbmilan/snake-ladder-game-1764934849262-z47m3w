@@ -1,0 +1,17 @@
+src/
+├── components/
+│   ├── GameBoard.tsx       # Main game board
+│   ├── GameBoard.css
+│   ├── PlayerSetup.tsx     # Initial player setup
+│   ├── PlayerSetup.css
+│   ├── GameControls.tsx    # Leaderboard & controls
+│   ├── GameControls.css
+│   ├── WinnerModal.tsx     # Victory celebration
+│   └── WinnerModal.css
+├── types/
+│   └── index.ts           # TypeScript interfaces
+├── utils/
+│   └── gameData.ts        # Snakes & ladders positions
+├── App.tsx                # Main app component
+├── main.tsx              # App entry point
+└── styles.css            # Global styles
